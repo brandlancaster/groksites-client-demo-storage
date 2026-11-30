@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Get a quote | Wainyard Moving &amp; Storage</title>
+  <meta name="description" content="Request a sample moving quote from Wainyard. Tell us the move date, from and to addresses, and home size. This demo form sends nothing.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="canonical" href="https://gs-demo-storage.pages.dev/quote">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wainyard Moving &amp; Storage">
+  <meta property="og:title" content="Get a quote | Wainyard Moving &amp; Storage">
+  <meta property="og:description" content="Request a sample moving quote from Wainyard. Tell us the move date, from and to addresses, and home size. This demo form sends nothing.">
+  <meta property="og:url" content="https://gs-demo-storage.pages.dev/quote">
+  <meta property="og:image" content="https://gs-demo-storage.pages.dev/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0F2F2C">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Syne:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  
+</head><body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-bar">Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Wainyard Moving &amp; Storage is a fictional business.</div>
+  <div class="livery" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class="brand" href="index.html" aria-label="Wainyard Moving &amp; Storage home">
+        <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="7" fill="#0B7A6E"/>
+        <path d="M7 13.2h14.2a1.2 1.2 0 0 1 1.2 1.2V22H7z" fill="#FBFCFB"/>
+        <path d="M7 16.4H4.4V22H7z" fill="#FBFCFB"/>
+        <rect x="7.6" y="16.2" width="13.2" height="1.5" fill="#D61F3A"/>
+        <circle cx="9.4" cy="22.2" r="1.85" fill="#122926"/>
+        <circle cx="18.8" cy="22.2" r="1.85" fill="#122926"/>
+        <circle cx="9.4" cy="22.2" r="0.7" fill="#F3F6F4"/>
+        <circle cx="18.8" cy="22.2" r="0.7" fill="#F3F6F4"/>
+      </svg>
+        <span class="wordmark">Wainyard<small>Moving &amp; Storage</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"></span>Menu</button>
+      <nav id="menu" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="moving.html">Moving</a>
+        <a href="storage.html">Storage</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Visit</a>
+        <a href="quote.html" class="nav-cta" aria-current="page">Get a quote</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Request a quote</p>
+        <h1>Tell us the date, the addresses, and the size of the home.</h1>
+        <p class="lead">This form is a static demo. When you submit it, you’ll see a sample confirmation and nothing is sent.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap two-col">
+        <form class="form" id="quote-form" action="#" method="post" novalidate>
+          <div class="row">
+            <div>
+              <label for="name">Full name <span class="req">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div>
+              <label for="phone">Phone <span class="req">*</span></label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required>
+            </div>
+          </div>
+          <div>
+            <label for="email">Email <span class="req">*</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+          </div>
+          <div class="row">
+            <div>
+              <label for="move-date">Move date <span class="req">*</span></label>
+              <input id="move-date" name="move-date" type="date" required>
+            </div>
+            <div>
+              <label for="home-size">Home size <span class="req">*</span></label>
+              <select id="home-size" name="home-size" required>
+                <option value="">Select a size</option>
+                <option>Studio</option>
+                <option>1 bedroom</option>
+                <option>2 bedroom</option>
+                <option>3 bedroom</option>
+                <option>4 bedroom or larger</option>
+                <option>Small office</option>
+              </select>
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="from">Moving from <span class="req">*</span></label>
+              <input id="from" name="from" type="text" autocomplete="address-line1" required placeholder="City or street, e.g. Brinley Crossing">
+            </div>
+            <div>
+              <label for="to">Moving to <span class="req">*</span></label>
+              <input id="to" name="to" type="text" autocomplete="address-line1" required placeholder="City or street">
+            </div>
+          </div>
+          <div class="row">
+            <div>
+              <label for="packing">Packing help</label>
+              <select id="packing" name="packing">
+                <option>Not sure yet</option>
+                <option>We’ll pack ourselves</option>
+                <option>Pack a few rooms</option>
+                <option>Full packing</option>
+              </select>
+            </div>
+            <div>
+              <label for="storage">Storage needed?</label>
+              <select id="storage" name="storage">
+                <option>Not sure yet</option>
+                <option>No storage</option>
+                <option>Yes, short term</option>
+                <option>Yes, month to month</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="notes">Notes (stairs, tight access, piano, preferred time)</label>
+            <textarea id="notes" name="notes"></textarea>
+          </div>
+          <p class="fine">Required fields are marked with an asterisk. This is a sample form and does not send a message.</p>
+          <div>
+            <button class="btn primary" type="submit">Submit quote request</button>
+          </div>
+          <div class="form-msg" id="quote-form-msg"></div>
+        </form>
+
+        <aside>
+          <div class="sidebar-card">
+            <h2>What to have ready</h2>
+            <ul>
+              <li>Preferred move date (and a backup if you have one)</li>
+              <li>From and to addresses, or at least the cities</li>
+              <li>Home size, plus stairs or long carries</li>
+              <li>Whether you want packing or a storage unit</li>
+            </ul>
+          </div>
+          <div class="sidebar-card">
+            <h2>Prefer to talk?</h2>
+            <p>Call the office at <a href="tel:+15555550163">(555) 555-0163</a> or visit us at 220 Relay Road, Brinley Crossing. Sample office hours are on the Visit page.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="Wainyard home">
+            <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="7" fill="#0B7A6E"/>
+        <path d="M7 13.2h14.2a1.2 1.2 0 0 1 1.2 1.2V22H7z" fill="#FBFCFB"/>
+        <path d="M7 16.4H4.4V22H7z" fill="#FBFCFB"/>
+        <rect x="7.6" y="16.2" width="13.2" height="1.5" fill="#D61F3A"/>
+        <circle cx="9.4" cy="22.2" r="1.85" fill="#122926"/>
+        <circle cx="18.8" cy="22.2" r="1.85" fill="#122926"/>
+        <circle cx="9.4" cy="22.2" r="0.7" fill="#F3F6F4"/>
+        <circle cx="18.8" cy="22.2" r="0.7" fill="#F3F6F4"/>
+      </svg>
+            <span class="wordmark">Wainyard<small>Moving &amp; Storage</small></span>
+          </a>
+          <p>A local moving company and self-storage yard in Brinley Crossing. Local and long-distance moves, packing, and drive-up storage units.</p>
+          <p>220 Relay Road, Brinley Crossing<br>
+          <a href="tel:+15555550163">(555) 555-0163</a><br>
+          <a href="mailto:hello@wainyard.example.com">hello@wainyard.example.com</a></p>
+        </div>
+        <div>
+          <h2>Pages</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="moving.html">Moving services</a></li>
+            <li><a href="storage.html">Storage units</a></li>
+            <li><a href="quote.html">Get a quote</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Visit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Office hours</h2>
+          <p>Sample hours: Monday–Friday 8:00 a.m.–6:00 p.m., Saturday 9:00 a.m.–3:00 p.m., Sunday closed. Storage gate access is listed on the Visit page.</p>
+        </div>
+      </div>
+      <div class="legal">
+        <p>© <span data-year></span> Wainyard Moving &amp; Storage. Fictional business for a portfolio demo.</p>
+        <p>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Wainyard Moving &amp; Storage is a fictional business.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
