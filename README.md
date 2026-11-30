@@ -42,7 +42,7 @@ Then open http://127.0.0.1:8995/
 
 **Quote and contact forms.** `#quote-form` and `#contact-form` are front-end only. In `script.js`, the submit handler prevents the default action and shows a sample confirmation. Nothing is sent. To wire them later, replace that handler with a form service or backend.
 
-**Sample content.** Testimonials are labeled “Sample testimonial.” Prices and hours are marked as samples. Phone `(555) 555-0163`, email `hello@wainyard.example.com`, and 220 Relay Road, Brinley Crossing are placeholders. Photographs are generated imagery for this demo, not a real company’s fleet or yard.
+**Sample content.** Testimonials are labeled “Sample testimonial.” Prices and hours are marked as samples. Phone `(555) 555-0158`, email `hello@wainyard.example.com`, and 220 Relay Road, Brinley Crossing are placeholders. Photographs are generated imagery for this demo, not a real company’s fleet or yard.
 
 **Photographs.** Replace files in `images/` with real, approved photos (keep the same filenames, or update the `src` attributes). Prefer compressed WebP. Originals can be stored in `images/src/` (gitignored).
 
@@ -52,7 +52,7 @@ Then open http://127.0.0.1:8995/
 
 - **Name:** Wainyard Moving & Storage
 - **Location:** 220 Relay Road, Brinley Crossing (fictional town)
-- **Phone:** (555) 555-0163
+- **Phone:** (555) 555-0158
 - **Email:** hello@wainyard.example.com
 - **Palette:** teal ink `#0F2F2C`, paper `#F3F6F4`, teal `#0B7A6E`, signal red `#D61F3A`, gold `#E8B31A`
 - **Type:** Syne (headings), IBM Plex Sans (body)
