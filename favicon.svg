@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Wainyard">
+  <rect width="32" height="32" rx="7" fill="#0B7A6E"/>
+  <path d="M7 13.2h14.2a1.2 1.2 0 0 1 1.2 1.2V22H7z" fill="#FBFCFB"/>
+  <path d="M7 16.4H4.4V22H7z" fill="#FBFCFB"/>
+  <rect x="7.6" y="16.2" width="13.2" height="1.5" fill="#D61F3A"/>
+  <circle cx="9.4" cy="22.2" r="1.85" fill="#122926"/>
+  <circle cx="18.8" cy="22.2" r="1.85" fill="#122926"/>
+  <circle cx="9.4" cy="22.2" r="0.7" fill="#F3F6F4"/>
+  <circle cx="18.8" cy="22.2" r="0.7" fill="#F3F6F4"/>
+</svg>
